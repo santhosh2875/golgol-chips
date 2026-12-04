@@ -1,0 +1,13 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Internal maker's picture guide - not part of the published site
+guide.html
+guide-*.html
+test-*.html
